@@ -1,0 +1,14 @@
+# real settings, only the config.example.sh files go up
+config.sh
+*_config.sh
+
+# no data or logs
+*.USF
+*.gz
+*.csv
+*.log
+*.pdf
+
+__pycache__/
+*.pyc
+.Rhistory

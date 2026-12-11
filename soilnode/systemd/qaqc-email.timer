@@ -1,0 +1,10 @@
+# every morning at 7:40, after the 7:35 pull-new
+[Unit]
+Description=run qaqc-email every morning
+
+[Timer]
+OnCalendar=*-*-* 07:40:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

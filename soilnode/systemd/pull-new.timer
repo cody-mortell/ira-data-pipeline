@@ -1,0 +1,11 @@
+# every hour at :35. the MXs upload at :15 every 6 h, hourly means it doesn't matter
+# if a clock is off or an upload is late, the next run picks it up
+[Unit]
+Description=run pull-new every hour
+
+[Timer]
+OnCalendar=*-*-* *:35:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

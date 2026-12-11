@@ -1,0 +1,9 @@
+# 5 min after every boot, plenty of time to get on the internet
+[Unit]
+Description=run mx-boot-alert 5 min after boot
+
+[Timer]
+OnBootSec=5min
+
+[Install]
+WantedBy=timers.target

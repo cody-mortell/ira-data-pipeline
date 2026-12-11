@@ -1,0 +1,10 @@
+[Unit]
+Description=daily chamber email (status + fluxes)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=soilnode
+WorkingDirectory=/home/soilnode/qaqc
+ExecStart=/home/soilnode/qaqc/scripts/daily_email.sh

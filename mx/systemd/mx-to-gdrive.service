@@ -1,0 +1,10 @@
+# change USERNAME (2 places) to the MX username
+[Unit]
+Description=gzip finished USF files and upload them to the lab drive
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=USERNAME
+ExecStart=/home/USERNAME/scripts/mx_to_gdrive.sh

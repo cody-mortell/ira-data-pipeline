@@ -1,0 +1,13 @@
+# change USERNAME (2 places) to the MX username
+# started by mx-boot-alert.timer. if the upload fails it tries again every 10 min until it works
+[Unit]
+Description=tell the drive the MX rebooted
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=USERNAME
+ExecStart=/home/USERNAME/scripts/mx_boot_alert.sh
+Restart=on-failure
+RestartSec=10min

@@ -1,0 +1,10 @@
+# MX clock. Persistent=true catches up a missed run when the MX comes back on
+[Unit]
+Description=run mx-to-gdrive every 6 h
+
+[Timer]
+OnCalendar=*-*-* 00,06,12,18:15:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

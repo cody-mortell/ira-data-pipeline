@@ -1,0 +1,10 @@
+[Unit]
+Description=email me if an MX restarted or lost the LI-7820
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=soilnode
+WorkingDirectory=/home/soilnode/qaqc
+ExecStart=/home/soilnode/qaqc/scripts/check_restarts.sh

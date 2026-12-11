@@ -1,0 +1,10 @@
+[Unit]
+Description=pull new chamber files from the drive, add them to the manifest, parse them
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=soilnode
+WorkingDirectory=/home/soilnode/qaqc
+ExecStart=/home/soilnode/qaqc/scripts/pull_new.sh

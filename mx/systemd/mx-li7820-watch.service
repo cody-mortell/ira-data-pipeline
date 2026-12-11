@@ -1,0 +1,8 @@
+# change USERNAME (2 places) to the MX username
+[Unit]
+Description=check eosLink is still connected to the LI-7820
+
+[Service]
+Type=oneshot
+User=USERNAME
+ExecStart=/home/USERNAME/scripts/mx_li7820_watch.sh

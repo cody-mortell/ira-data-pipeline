@@ -1,0 +1,10 @@
+# every 15 min. eosLink never reconnects on its own, so a dropped connection is still dropped
+# at the next check, nothing gets missed between checks
+[Unit]
+Description=run mx-li7820-watch every 15 min
+
+[Timer]
+OnCalendar=*-*-* *:00/15:00
+
+[Install]
+WantedBy=timers.target
